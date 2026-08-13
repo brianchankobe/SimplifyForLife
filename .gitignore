@@ -1,0 +1,10 @@
+# Logs and data
+review_list/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
