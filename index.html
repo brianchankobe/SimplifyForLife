@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>断舍离与复盘清单</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>断舍离与复盘清单</h1>
+      <p class="subtitle">清空浏览器标签页，释放认知负荷</p>
+    </header>
+
+    <section class="add-section">
+      <form id="add-form">
+        <div class="form-group">
+          <label for="url-input">网页链接</label>
+          <input type="url" id="url-input" placeholder="https://..." required>
+        </div>
+        <div class="form-group">
+          <label for="reason-input">保留理由 / 待办事项</label>
+          <input type="text" id="reason-input" placeholder="为什么一直开着这个页面？" required>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn primary-btn">添加至清单</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="controls-section">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="core">核心任务</button>
+        <button class="filter-btn" data-filter="waiting">等待列表</button>
+      </div>
+      <div class="data-actions">
+        <button id="export-btn" class="btn">导出 JSON</button>
+        <button id="import-btn" class="btn">导入 JSON</button>
+        <input type="file" id="file-input" accept=".json" style="display: none;">
+      </div>
+    </section>
+
+    <section class="list-section">
+      <table id="data-table">
+        <thead>
+          <tr>
+            <th width="35%">页面链接</th>
+            <th width="40%">保留理由</th>
+            <th width="15%">状态</th>
+            <th width="10%">操作</th>
+          </tr>
+        </thead>
+        <tbody id="table-body">
+          <!-- 数据行将通过 JS 动态生成 -->
+        </tbody>
+      </table>
+      <div id="empty-state" class="empty-state">
+        清单空空如也，做得好！
+      </div>
+    </section>
+  </div>
+
+  <!-- Confirm Delete Modal -->
+  <div id="confirm-modal" class="modal-overlay" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+    <div class="modal-content">
+      <h3 id="modal-title">确认删除</h3>
+      <p>确定要删除这条记录吗？</p>
+      <div class="modal-actions">
+        <button id="modal-cancel-btn" class="secondary-btn">取消</button>
+        <button id="modal-confirm-btn" class="delete-btn">确认删除</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

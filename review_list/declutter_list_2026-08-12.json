@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1786579102405",
+    "url": "https://www.claudedirectory.org/blog/claude-code-loop-guide#what-loop-actually-does",
+    "reason": "Loop 学习",
+    "status": "core",
+    "createdAt": "2026-08-12T23:58:22.405Z"
+  },
+  {
+    "id": "1786579092011",
+    "url": "https://claude.com/blog/building-verification-loops-in-claude-code-with-skills#:~:text=%2Fverify%20skill%3A%20builds%2C%20runs%2C%20and%20observes%20the,set%20up%20and%20configured%20GitHub%20Actions%2C%20below).",
+    "reason": "Loop 学习",
+    "status": "core",
+    "createdAt": "2026-08-12T23:58:12.011Z"
+  },
+  {
+    "id": "1786579065596",
+    "url": "https://claude.com/blog/getting-started-with-loops#:~:text=On%20the%20Claude%20Code%20team%2C%20we%20define,of%20task%20is%20most%20appropriate%20for%20each.",
+    "reason": "Loop 学习",
+    "status": "core",
+    "createdAt": "2026-08-12T23:57:45.596Z"
+  },
+  {
+    "id": "1785563695040",
+    "url": "https://martinfowler.com/articles/harness-engineering.html",
+    "reason": "研究harness engineering，还没学完。",
+    "status": "waiting",
+    "createdAt": "2026-08-01T05:54:55.040Z"
+  },
+  {
+    "id": "1785563493448",
+    "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+    "reason": "想研究 Harness 工程， 还没学习",
+    "status": "waiting",
+    "createdAt": "2026-08-01T05:51:33.448Z"
+  }
+]

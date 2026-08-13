@@ -1,0 +1,11 @@
+{
+  "name": "media-running",
+  "version": "1.0.0",
+  "description": "断舍离与复盘清单",
+  "scripts": {
+    "start": "serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
